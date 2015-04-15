@@ -1,8 +1,6 @@
 #summary Browser support
 #labels Phase-Support
 
-<wiki:toc />
-
 = Introduction =
 
 Currently tested and supported browsers.
