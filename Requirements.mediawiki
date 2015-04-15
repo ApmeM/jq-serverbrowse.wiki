@@ -1,0 +1,15 @@
+= Introduction =
+
+Before starting please check you have all necessary files and your server configured correctly to work with this plugin.
+
+
+= Details =
+
+To use this plugin you will need to have the following files:
+
+|| *Files* || *Description* || *Url* ||
+|| jquery.js || Main jQuery file || http://jquery.com ||
+|| jquery-ui.js <br> jquery-ui.css <br> jquery-ui images || jQuery user interface library || http://jqueryui.com/||
+|| jquery.serverBrowser.js <br> folder.png <br> loading.gif <br> unknown.png || This plugin files || http://code.google.com/p/jq-serverbrowse/downloads/list ||
+
+When you have all necessaary files you can check [Usage usage example]
