@@ -1,3 +1,4 @@
+
 = Introduction =
 
 It is possible to configure plugin behaviour on the creating object stage:
