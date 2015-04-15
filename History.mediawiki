@@ -1,5 +1,3 @@
-#summary Version History
-
 = Introduction =
 
 Last version of this plugin can be found on the [http://code.google.com/p/jq-serverbrowse/downloads/list Downloads] tab.
